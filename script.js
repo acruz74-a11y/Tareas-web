@@ -4,12 +4,13 @@ import { getFirestore, collection, addDoc, getDocs, deleteDoc, doc, updateDoc, q
 
 // PEGA AQUÍ TU CONFIGURACIÓN DE FIREBASE
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
-  authDomain: "TU_PROYECTO.firebaseapp.com",
-  projectId: "TU_PROYECTO",
-  storageBucket: "TU_PROYECTO.appspot.com",
-  messagingSenderId: "TU_SENDER_ID",
-  appId: "TU_APP_ID"
+  apiKey: "AIzaSyDmFZ9g9PJSD8oNbgFouaYmZV78DRL9sxA",
+  authDomain: "tareas-web-76e9c.firebaseapp.com",
+  projectId: "tareas-web-76e9c",
+  storageBucket: "tareas-web-76e9c.firebasestorage.app",
+  messagingSenderId: "333840034502",
+  appId: "1:333840034502:web:6c55adf9bb53ece07285c7",
+  measurementId: "G-LE4CCZK0BR"
 };
 
 const app = initializeApp(firebaseConfig);
