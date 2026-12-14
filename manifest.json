@@ -1,0 +1,15 @@
+{
+  "name": "Lista de Tareas",
+  "short_name": "Tareas",
+  "start_url": "/Tareas-web/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "imagenes/img1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
