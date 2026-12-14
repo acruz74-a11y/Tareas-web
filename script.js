@@ -4,7 +4,7 @@ import { getFirestore, collection, addDoc, getDocs, deleteDoc, doc, updateDoc, q
 
 // PEGA AQUÍ TU CONFIGURACIÓN DE FIREBASE
 const firebaseConfig = {
-  apiKey: "AIzaSyDmFZ9g9PJSD8oNbgFouaYmZV78DRL9sxA",
+  apiKey: "AIzaSyD2IFsn_F8JmJEiURXa8gS1GObO8fVesYQ",
   authDomain: "tareas-web-76e9c.firebaseapp.com",
   projectId: "tareas-web-76e9c",
   storageBucket: "tareas-web-76e9c.firebasestorage.app",
